@@ -1,0 +1,9 @@
+Branch Name: b2
+
+This is branch b2.
+Developer: Anushiya Selvi
+
+Changes made in b2:
+- Added registration page.
+- Updated user profile.
+- Improved UI design.
